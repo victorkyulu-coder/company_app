@@ -1,0 +1,27 @@
+{
+  "name": "company",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "prisma": "^6.17.1"
+  },
+  "dependencies": {
+    "@prisma/client": "^6.17.1",
+    "express": "^5.1.0"
+  },
+  "description": "Node.js application for managing employees and departments using Prisma ORM with SQL Server.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mbuvi254/company-management-app.git"
+  },
+  "bugs": {
+    "url": "https://github.com/mbuvi254/company-management-app/issues"
+  },
+  "homepage": "https://github.com/mbuvi254/company-management-app#readme"
+}
